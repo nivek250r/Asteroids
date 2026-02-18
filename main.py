@@ -25,7 +25,6 @@ def main():
     player = Player(SCREEN_WIDTH/2, SCREEN_HEIGHT/2)
     AsteroidField()
 
-
     while True:
         log_state()
 
